@@ -1,0 +1,21 @@
+{
+    "name": "vendor/eco",
+    "description": "vendor/eco",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Vendor\\Eco\\": "htdocs/Eco/src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ecoconnect",
+            "email": "ecoconnect2000@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "phpmailer/phpmailer": "*"
+    }
+}
